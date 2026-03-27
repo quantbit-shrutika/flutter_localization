@@ -1,0 +1,7 @@
+{
+  "@@locale": "en",
+  "india": "India",
+  "changeLocale" : "Change Locale",
+  "@india": {"description": "noun"},
+  "@changeLocale": {"description": "verb"}
+}
